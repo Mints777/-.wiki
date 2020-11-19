@@ -11,7 +11,7 @@
 iPhone 7 plus （美版）128G / iPhone os12.4.1 (16G102)
 Shadowrocket 2.1.61（1052）
 
-此文档适用于：[NSFWCloud](https://nsfwcloud.com/auth/register?code=ym7L)        [猫熊网络加速](https://maoxiong.cloud/auth/register?code=8IM4)
+此文档适用于：[NSFWCloud](https://nsfwcloud.com/auth/register?code=ym7L) 
 
 文档中的某些内容可能随软件版本迭代而失效。
 
@@ -56,6 +56,7 @@ NSFWCloud　vip2年付及以上免费提供账号下载。
 **# 3）手动添加服务器信息**
 
 ![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008204959582.png)
+
 如图，根据自己掌握的节点信息，一次填写即可~
 
 
