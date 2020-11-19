@@ -55,8 +55,7 @@ NSFWCloud　vip2年付及以上免费提供账号下载。
 
   **3）手动添加服务器信息**
 
-![image-20201008204959582](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008204959582.png)
-
+![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008204959582.png)
 如图，根据自己掌握的节点信息，一次填写即可~
 
 
@@ -65,7 +64,7 @@ NSFWCloud　vip2年付及以上免费提供账号下载。
 
 请预先登陆机场官网，在官网首页的底部点击一键导入Shadowrocket按钮。
 
-![image-20201008205359242](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008205359242.png)
+![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008205359242.png)
 
 
 
@@ -79,7 +78,7 @@ NSFWCloud　vip2年付及以上免费提供账号下载。
 
 Shadowrocket会从订阅服务器自行获取订阅信息并添加节点到本地。
 
-![image-20201008205824292](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008205824292.png)![image-20201008205854321](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008205854321.png)![image-20201008210028539](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008210028539.png)
+![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008205824292.png)![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008205854321.png)![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008210028539.png)
 
 
 
