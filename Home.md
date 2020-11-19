@@ -11,7 +11,7 @@
 iPhone 7 plus （美版）128G / iPhone os12.4.1 (16G102)
 Shadowrocket 2.1.61（1052）
 
-此文档适用于：[NSFWCloud](https://nsfwcloud.com/auth/register?code=ym7L)
+此文档适用于：[NSFWCloud](https://nsfwcloud.com/auth/register?code=ym7L)        [猫熊网络加速](https://maoxiong.cloud/auth/register?code=8IM4)
 
 文档中的某些内容可能随软件版本迭代而失效。
 
