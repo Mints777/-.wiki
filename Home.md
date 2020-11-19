@@ -1,6 +1,6 @@
-# IOS - Shadowrocket (小火箭) 使用教程
+**# # IOS - Shadowrocket (小火箭) 使用教程**
 
-### 简介
+**## ### 简介**
 
  Shadowrocket是ios平台上较早出现的支持SSR协议的客户端，坊间称之为“小火箭”。
 
@@ -17,7 +17,7 @@ Shadowrocket 2.1.61（1052）
 
 
 
-### 下载安装
+**## ### 下载安装**
 
 小火箭在中国大陆已被下架，请使用非国区账号在AppStore下载。
 
@@ -27,17 +27,17 @@ NSFWCloud　vip2年付及以上免费提供账号下载。
 
 
 
-### 快速上手
+**## ### 快速上手**
 
 
 
-#### 添加服务器
+**## #### 添加服务器**
 
-###### **A.在无订阅链接的情况下：**
+**### ###### **A.在无订阅链接的情况下：****
 
 小火箭支持多种方式添加节点。
 
-  **1） 扫码导入（推荐）**
+  ### **1） 扫码导入（推荐）**
 
 如果你有节点的二维码，可直接点击小火箭左上角的扫码按钮，软件可自动识别并添加。
 
@@ -45,7 +45,7 @@ NSFWCloud　vip2年付及以上免费提供账号下载。
 ![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008203927665.png)
 
 
-  **2）复制节点连接导入**
+###   **2）复制节点连接导入**
 
 节点链接通常以 ssr://  或者 vmess:// 这类的字符为开头，后面又跟着很多字符。我们直接
 复制节点链接，打开小火箭，软件会自动侦测剪贴板内容并识别节点信息，弹窗询问是否保
@@ -53,14 +53,14 @@ NSFWCloud　vip2年付及以上免费提供账号下载。
 
 
 
-  **3）手动添加服务器信息**
+###   **3）手动添加服务器信息**
 
 ![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008204959582.png)
 如图，根据自己掌握的节点信息，一次填写即可~
 
 
 
-## ###### B.有订阅链接的情况下（推荐）:
+**## ## ###### B.有订阅链接的情况下（推荐）:**
 
 请预先登陆机场官网，在官网首页的底部点击一键导入Shadowrocket按钮。
 
@@ -82,14 +82,13 @@ Shadowrocket会从订阅服务器自行获取订阅信息并添加节点到本�
 
 
 
-#### **启动服务**
+**### **#### **启动服务******
 
 在上面的步骤中，已完成基本设置。
 
 此时点击【连通性测试】，在若干秒之后，节点的右侧会有数值显示。
 
-![image-20201008210257557](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008210257557.png)![image-20201008210425912](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008210425912.png)
-
+![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008210257557.png)![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008210425912.png)
 
 
 建议选择一个延迟较低的节点后打开右上角的开关进行连接。
@@ -104,19 +103,19 @@ Shadowrocket会从订阅服务器自行获取订阅信息并添加节点到本�
 
 
 
-### 进阶使用
+**## ### 进阶使用**
 
 
 
-#### 设置分流模式
+**### #### 设置分流模式**
 
  【全局路由】选项建议设置为默认的 配置 以实现自动分流功能，不影响国内服务的连接。
 
-![](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008210840698.png)
+![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008210840698.png)
 
 
 
-#### 添加第三方分流规则
+**### #### 添加第三方分流规则**
 
 点击软件底部的【配置】，再点击右上角 + ，将以下配置文件地址粘贴进去
 
@@ -128,15 +127,14 @@ Ihie1大佬提供的规则：
 https://raw.githubusercontent.com/lhie1/Rules/master/Shadowrocket/Complete.conf
 ```
 
-![image-20201008213307134](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008213307134.png)![image-20201008213323475](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008213323475.png)
-
+![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008213307134.png)![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008213323475.png)
 点击下载好的远程文件，选择【使用配置】。
 
-![image-20201008213414124](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008213414124.png)
+![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008213414124.png)
 
 
 
-#### 场景模式
+**## #### 场景模式**
 
 有时候我们会遇到这类情况：当路由器已经挂载了科学上网的环境，那么如何让小火箭在
 
@@ -152,19 +150,18 @@ https://raw.githubusercontent.com/lhie1/Rules/master/Shadowrocket/Complete.conf
 
 
 
-#### 按需求连接
+**## #### 按需求连接**
 
 按需求连接，就是当你试图连接被屏蔽的网站时，小火箭会自行打开并运行。
 
 如图，点击下方的【设置】，找到【按需求连接】打开开关即可。
 
-![image-20201008213655947](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008213655947.png)![image-20201008213716405](C:\Users\kang\AppData\Roaming\Typora\typora-user-images\image-20201008213716405.png)
+![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008213655947.png)![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008213716405.png)
 
 
 
 
-
-#### 关于分流规则
+**## #### 关于分流规则**
 
 貌似目前能使用的分流规则已经为数不多了
 
