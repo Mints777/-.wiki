@@ -41,8 +41,8 @@ NSFWCloud　vip2年付及以上免费提供账号下载。
 
 如果你有节点的二维码，可直接点击小火箭左上角的扫码按钮，软件可自动识别并添加。
 
-https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008203927665.png
 
+![](https://github.com/Mints777/image/blob/Mints777-patch-%E8%AF%B4%E6%98%8E/image-20201008203927665.png)
 
 
   **2）复制节点连接导入**
